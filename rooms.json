@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Workshop",
+    "subtitle": "Golem Works Tier 1",
+    "icon": "icons/IconGolemWorks.webp",
+    "mods": [
+      "8% increased effect of Temple Mods from Generators, Synthflesh Labs, Flesh Surgeons, Transcendent Barracks, and Alchemy Labs"
+    ],
+    "description": ""
+  },
+  {
+    "name": "Commander's Chamber",
+    "subtitle": "Commander Tier 1",
+    "icon": "icons/IconCommander.webp",
+    "mods": [
+      "Rare Monsters have 15% increased Effectiveness"
+    ],
+    "description": "May contain a bench allowing modification of equipment\\nLow chance for Quipolatl's Medallion"
+  },
+  {
+    "name": "Guardhouse",
+    "subtitle": "Garrison Tier 1",
+    "icon": "icons/IconGarrison.webp",
+    "mods": [
+      "10% increased number of Monster Packs"
+    ],
+    "description": "May contain a bench allowing modification of equipment"
+  },
+  {
+    "name": "Bronzeworks",
+    "subtitle": "Smithy Tier 1",
+    "icon": "icons/IconSmithy.webp",
+    "mods": [
+      "Chests have 15% more Item Rarity"
+    ],
+    "description": "Contains a bench to improve equipment quality\\n\r\nTier 3 allows further improvement of equipment quality above 20%\\nLow chance for Quipolatl's Medallion"
+  },
+  {
+    "name": "Depot",
+    "subtitle": "Armoury Tier 1",
+    "icon": "icons/IconArmoury.webp",
+    "mods": [
+      "Humanoid Monsters have 15% increased Effectiveness"
+    ],
+    "description": "Contains Equipment"
+  },
+  {
+    "name": "Thaumaturge's Laboratory",
+    "subtitle": "Thaumaturge Tier 1",
+    "icon": "icons/IconThaumaturge.webp",
+    "mods": [
+      "8% increased effect of Temple Mods from Corruption Chambers, Treasure Vaults, and Sacrificial Chambers"
+    ],
+    "description": "Contains a device to set a gem to have 3 support gem sockets\\n\r\nTier 3 allows Further Corruption of Gems\\nLow chance for Quipolatl's Medallion"
+  },
+  {
+    "name": "Altar of Sacrifice",
+    "subtitle": "Sacrificial Chamber Tier 1",
+    "icon": "icons/IconSacrificialChamber.webp",
+    "mods": [
+      "15% increased amount of Rare Chests"
+    ],
+    "description": ""
+  },
+  {
+    "name": "Crimson Hall",
+    "subtitle": "Corruption Chamber Tier 1",
+    "icon": "icons/IconCorruption.webp",
+    "mods": [
+      "Rare Monsters have a 15% chance to have an additional Modifier"
+    ],
+    "description": "Contains a device to Corrupt Items\\n\r\nTier 3 allows Further Corruption of Equipment"
+  },
+  {
+    "name": "Surgeon's Ward",
+    "subtitle": "Flesh Surgeon Tier 1",
+    "icon": "icons/IconFleshSurgeon.webp",
+    "mods": [
+      "Unique Monsters have 10% increased Effectiveness"
+    ],
+    "description": "Tier 3 allows Limb Modification\\nLow chance for Quipolatl's Medallion"
+  },
+  {
+    "name": "Prosthetic Research",
+    "subtitle": "Synthflesh Lab Tier 1",
+    "icon": "icons/IconSynthflesh.webp",
+    "mods": [
+      "Monsters grant 10% increased Experience"
+    ],
+    "description": ""
+  },
+  {
+    "name": "Chamber of Souls",
+    "subtitle": "Alchemy Lab Tier 1",
+    "icon": "icons/IconAlchemyLab.webp",
+    "mods": [
+      "15% increased Rarity of Items Dropped by Monsters"
+    ],
+    "description": "Tier 3 allows Soul Core Corruption\\nLow chance for Quipolatl's Medallion"
+  },
+  {
+    "name": "Sealed Vault",
+    "subtitle": "Treasure Vault Tier 1",
+    "icon": "icons/IconVault.webp",
+    "mods": [
+      "25% increased Rarity of Items Dropped by Monsters"
+    ],
+    "description": ""
+  },
+  {
+    "name": "Dynamo",
+    "subtitle": "Generator Tier 1",
+    "icon": "icons/IconGenerator.webp",
+    "mods": [
+      "Construct Monsters have 15% increased Effectiveness"
+    ],
+    "description": "Provides power to nearby rooms, increasing in range every tier\\n\r\nMay contain a bench allowing modification of equipment"
+  },
+  {
+    "name": "Spymaster's Study",
+    "subtitle": "Spymaster Tier 1",
+    "icon": "icons/IconViperSpymaster.webp",
+    "mods": [
+      "8% increased effect of Temple Mods from Garrisons, Commanders, Armouries, Smithies, and Legion Barracks"
+    ],
+    "description": ""
+  },
+  {
+    "name": "Atziri's Chamber",
+    "subtitle": "Atziri's Chamber Tier 1",
+    "icon": "icons/IconAtziri.webp",
+    "mods": [],
+    "description": ""
+  }
+]
